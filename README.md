@@ -1,0 +1,1 @@
+# sampleNewJavaProject
